@@ -17,3 +17,4 @@ C:\Users\AtmajBhanu\Desktop\StudentManagementSystem\StudentManagementSystem\Stud
 C:\Users\AtmajBhanu\Desktop\StudentManagementSystem\StudentManagementSystem\StudentManagement.Infrastructure\obj\Debug\net8.0\StudentManagement.Infrastructure.pdb
 C:\Users\AtmajBhanu\Desktop\StudentManagementSystem\StudentManagementSystem\StudentManagement.Infrastructure\obj\Debug\net8.0\StudentManagement.Infrastructure.genruntimeconfig.cache
 C:\Users\AtmajBhanu\Desktop\StudentManagementSystem\StudentManagementSystem\StudentManagement.Infrastructure\obj\Debug\net8.0\ref\StudentManagement.Infrastructure.dll
+C:\Users\AtmajBhanu\Desktop\StudentManagementSystem\StudentManagementSystem\StudentManagement.Infrastructure\obj\Debug\net8.0\StudentManagement.Infrastructure.sourcelink.json

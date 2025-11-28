@@ -173,3 +173,12 @@ C:\Users\AtmajBhanu\Desktop\StudentManagementSystem\StudentManagementSystem\Stud
 C:\Users\AtmajBhanu\Desktop\StudentManagementSystem\StudentManagementSystem\StudentManagement.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
 C:\Users\AtmajBhanu\Desktop\StudentManagementSystem\StudentManagementSystem\StudentManagement.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
 C:\Users\AtmajBhanu\Desktop\StudentManagementSystem\StudentManagementSystem\StudentManagement.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AtmajBhanu\Desktop\StudentManagementSystem\StudentManagementSystem\StudentManagement.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\AtmajBhanu\Desktop\StudentManagementSystem\StudentManagementSystem\StudentManagement.API\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\AtmajBhanu\Desktop\StudentManagementSystem\StudentManagementSystem\StudentManagement.API\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\AtmajBhanu\Desktop\StudentManagementSystem\StudentManagementSystem\StudentManagement.API\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\AtmajBhanu\Desktop\StudentManagementSystem\StudentManagementSystem\StudentManagement.API\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\AtmajBhanu\Desktop\StudentManagementSystem\StudentManagementSystem\StudentManagement.API\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\AtmajBhanu\Desktop\StudentManagementSystem\StudentManagementSystem\StudentManagement.API\obj\Debug\net8.0\StudentManagement.API.sourcelink.json
+C:\Users\AtmajBhanu\Desktop\StudentManagementSystem\StudentManagementSystem\StudentManagement.API\bin\Debug\net8.0\FluentValidation.dll
+C:\Users\AtmajBhanu\Desktop\StudentManagementSystem\StudentManagementSystem\StudentManagement.API\bin\Debug\net8.0\FluentValidation.DependencyInjectionExtensions.dll

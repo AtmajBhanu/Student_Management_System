@@ -1,5 +1,6 @@
 ﻿using MediatR;
 using StudentManagement.Application.DTOs.CourseDtos;
+using StudentManagement.Application.DTOs.StudentDto;
 
 namespace StudentManagement.Application.Queries.Courses
 {

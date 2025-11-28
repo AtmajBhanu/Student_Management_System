@@ -1,4 +1,5 @@
 ﻿using MediatR;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using StudentManagement.Application.Commands.Courses;
@@ -17,8 +18,8 @@ namespace StudentManagement.API.Controllers
         {
             _mediator = mediator;
         }
-
         [HttpGet]
+        [Authorize(Roles = "Admin,User")]
         public async Task<ActionResult<List<CourseListDto>>> GetAll()
         {
             var result = await _mediator.Send(new GetCoursesQuery());
@@ -26,6 +27,7 @@ namespace StudentManagement.API.Controllers
         }
 
         [HttpGet("{id:int}")]
+        [Authorize(Roles = "Admin,User")]
         public async Task<ActionResult<CourseDetailsDto>> GetById(int id)
         {
             var result = await _mediator.Send(new GetCourseByIdQuery(id));
@@ -34,6 +36,7 @@ namespace StudentManagement.API.Controllers
         }
 
         [HttpPost]
+        [Authorize(Roles = "Admin")]
         public async Task<ActionResult<CourseDetailsDto>> Create([FromBody] CreateCourseDto dto)
         {
             var result = await _mediator.Send(new CreateCourseCommand(dto));
@@ -42,6 +45,7 @@ namespace StudentManagement.API.Controllers
 
 
         [HttpPut("{id:int}")]
+        [Authorize (Roles = "Admin")]
         public async Task<ActionResult<CourseDetailsDto>> Update(int id,[FromBody] UpdateCourseDto dto)
         {
             if (id != dto.Id) return BadRequest("Id mismatch");
@@ -50,6 +54,7 @@ namespace StudentManagement.API.Controllers
         }
 
         [HttpDelete("{id:int}")]
+        [Authorize (Roles = "Admin")]
         public async Task<ActionResult> Delete(int id)
         {
             await _mediator.Send(new  DeleteCourseCommand(id));

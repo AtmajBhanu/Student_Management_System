@@ -3,32 +3,52 @@
   "WorkspaceRootPath": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1505F266-613C-474B-AD49-5076691B341C}|StudentManagement.Application\\StudentManagement.Application.csproj|c:\\users\\atmajbhanu\\desktop\\studentmanagementsystem\\studentmanagementsystem\\studentmanagement.application\\interfaces\\icourserepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1505F266-613C-474B-AD49-5076691B341C}|StudentManagement.Application\\StudentManagement.Application.csproj|solutionrelative:studentmanagement.application\\interfaces\\icourserepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B60E4C84-9A9C-4BAE-AA90-85F5904773F6}|StudentManagement.Infrastructure\\StudentManagement.Infrastructure.csproj|c:\\users\\atmajbhanu\\desktop\\studentmanagementsystem\\studentmanagementsystem\\studentmanagement.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B60E4C84-9A9C-4BAE-AA90-85F5904773F6}|StudentManagement.Infrastructure\\StudentManagement.Infrastructure.csproj|solutionrelative:studentmanagement.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1505F266-613C-474B-AD49-5076691B341C}|StudentManagement.Application\\StudentManagement.Application.csproj|c:\\users\\atmajbhanu\\desktop\\studentmanagementsystem\\studentmanagementsystem\\studentmanagement.application\\commands\\courses\\createcoursecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1505F266-613C-474B-AD49-5076691B341C}|StudentManagement.Application\\StudentManagement.Application.csproj|solutionrelative:studentmanagement.application\\commands\\courses\\createcoursecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6B05EA7E-3105-45F6-90E1-48F2442625DF}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\atmajbhanu\\desktop\\studentmanagementsystem\\studentmanagementsystem\\studentmanagement.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B05EA7E-3105-45F6-90E1-48F2442625DF}|StudentManagement.API\\StudentManagement.API.csproj|solutionrelative:studentmanagement.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6B05EA7E-3105-45F6-90E1-48F2442625DF}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\atmajbhanu\\desktop\\studentmanagementsystem\\studentmanagementsystem\\studentmanagement.api\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6B05EA7E-3105-45F6-90E1-48F2442625DF}|StudentManagement.API\\StudentManagement.API.csproj|solutionrelative:studentmanagement.api\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6B05EA7E-3105-45F6-90E1-48F2442625DF}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\atmajbhanu\\desktop\\studentmanagementsystem\\studentmanagementsystem\\studentmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6B05EA7E-3105-45F6-90E1-48F2442625DF}|StudentManagement.API\\StudentManagement.API.csproj|solutionrelative:studentmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6B05EA7E-3105-45F6-90E1-48F2442625DF}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\atmajbhanu\\desktop\\studentmanagementsystem\\studentmanagementsystem\\studentmanagement.api\\controllers\\enrollmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B05EA7E-3105-45F6-90E1-48F2442625DF}|StudentManagement.API\\StudentManagement.API.csproj|solutionrelative:studentmanagement.api\\controllers\\enrollmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B05EA7E-3105-45F6-90E1-48F2442625DF}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\atmajbhanu\\desktop\\studentmanagementsystem\\studentmanagementsystem\\studentmanagement.api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B05EA7E-3105-45F6-90E1-48F2442625DF}|StudentManagement.API\\StudentManagement.API.csproj|solutionrelative:studentmanagement.api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1505F266-613C-474B-AD49-5076691B341C}|StudentManagement.Application\\StudentManagement.Application.csproj|c:\\users\\atmajbhanu\\desktop\\studentmanagementsystem\\studentmanagementsystem\\studentmanagement.application\\queries\\courses\\getcoursebyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1505F266-613C-474B-AD49-5076691B341C}|StudentManagement.Application\\StudentManagement.Application.csproj|solutionrelative:studentmanagement.application\\queries\\courses\\getcoursebyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1505F266-613C-474B-AD49-5076691B341C}|StudentManagement.Application\\StudentManagement.Application.csproj|c:\\users\\atmajbhanu\\desktop\\studentmanagementsystem\\studentmanagementsystem\\studentmanagement.application\\interfaces\\icourserepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1505F266-613C-474B-AD49-5076691B341C}|StudentManagement.Application\\StudentManagement.Application.csproj|solutionrelative:studentmanagement.application\\interfaces\\icourserepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1505F266-613C-474B-AD49-5076691B341C}|StudentManagement.Application\\StudentManagement.Application.csproj|c:\\users\\atmajbhanu\\desktop\\studentmanagementsystem\\studentmanagementsystem\\studentmanagement.application\\queries\\students\\getstudentbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1505F266-613C-474B-AD49-5076691B341C}|StudentManagement.Application\\StudentManagement.Application.csproj|solutionrelative:studentmanagement.application\\queries\\students\\getstudentbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1505F266-613C-474B-AD49-5076691B341C}|StudentManagement.Application\\StudentManagement.Application.csproj|c:\\users\\atmajbhanu\\desktop\\studentmanagementsystem\\studentmanagementsystem\\studentmanagement.application\\queries\\courses\\getcoursebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1505F266-613C-474B-AD49-5076691B341C}|StudentManagement.Application\\StudentManagement.Application.csproj|solutionrelative:studentmanagement.application\\queries\\courses\\getcoursebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B60E4C84-9A9C-4BAE-AA90-85F5904773F6}|StudentManagement.Infrastructure\\StudentManagement.Infrastructure.csproj|c:\\users\\atmajbhanu\\desktop\\studentmanagementsystem\\studentmanagementsystem\\studentmanagement.infrastructure\\repositories\\courserepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B60E4C84-9A9C-4BAE-AA90-85F5904773F6}|StudentManagement.Infrastructure\\StudentManagement.Infrastructure.csproj|solutionrelative:studentmanagement.infrastructure\\repositories\\courserepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1505F266-613C-474B-AD49-5076691B341C}|StudentManagement.Application\\StudentManagement.Application.csproj|c:\\users\\atmajbhanu\\desktop\\studentmanagementsystem\\studentmanagementsystem\\studentmanagement.application\\validators\\auth\\registerdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1505F266-613C-474B-AD49-5076691B341C}|StudentManagement.Application\\StudentManagement.Application.csproj|solutionrelative:studentmanagement.application\\validators\\auth\\registerdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B05EA7E-3105-45F6-90E1-48F2442625DF}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\atmajbhanu\\desktop\\studentmanagementsystem\\studentmanagementsystem\\studentmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B05EA7E-3105-45F6-90E1-48F2442625DF}|StudentManagement.API\\StudentManagement.API.csproj|solutionrelative:studentmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B05EA7E-3105-45F6-90E1-48F2442625DF}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\atmajbhanu\\desktop\\studentmanagementsystem\\studentmanagementsystem\\studentmanagement.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B05EA7E-3105-45F6-90E1-48F2442625DF}|StudentManagement.API\\StudentManagement.API.csproj|solutionrelative:studentmanagement.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B05EA7E-3105-45F6-90E1-48F2442625DF}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\atmajbhanu\\desktop\\studentmanagementsystem\\studentmanagementsystem\\studentmanagement.api\\studentmanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6B05EA7E-3105-45F6-90E1-48F2442625DF}|StudentManagement.API\\StudentManagement.API.csproj|solutionrelative:studentmanagement.api\\studentmanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6B05EA7E-3105-45F6-90E1-48F2442625DF}|StudentManagement.API\\StudentManagement.API.csproj|c:\\users\\atmajbhanu\\desktop\\studentmanagementsystem\\studentmanagementsystem\\studentmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -42,113 +62,176 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 11,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.API\\Program.cs",
-              "RelativeDocumentMoniker": "StudentManagement.API\\Program.cs",
-              "ToolTip": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.API\\Program.cs",
-              "RelativeToolTip": "StudentManagement.API\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-03T05:17:39.06Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "GetCourseByIdQuery.cs",
-              "DocumentMoniker": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Application\\Queries\\Courses\\GetCourseByIdQuery.cs",
-              "RelativeDocumentMoniker": "StudentManagement.Application\\Queries\\Courses\\GetCourseByIdQuery.cs",
-              "ToolTip": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Application\\Queries\\Courses\\GetCourseByIdQuery.cs",
-              "RelativeToolTip": "StudentManagement.Application\\Queries\\Courses\\GetCourseByIdQuery.cs",
+              "DocumentIndex": 2,
+              "Title": "EnrollmentController.cs",
+              "DocumentMoniker": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.API\\Controllers\\EnrollmentController.cs",
+              "RelativeDocumentMoniker": "StudentManagement.API\\Controllers\\EnrollmentController.cs",
+              "ToolTip": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.API\\Controllers\\EnrollmentController.cs",
+              "RelativeToolTip": "StudentManagement.API\\Controllers\\EnrollmentController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-03T05:12:27.926Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ICourseRepositories.cs",
-              "DocumentMoniker": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Application\\Interfaces\\ICourseRepositories.cs",
-              "RelativeDocumentMoniker": "StudentManagement.Application\\Interfaces\\ICourseRepositories.cs",
-              "ToolTip": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Application\\Interfaces\\ICourseRepositories.cs",
-              "RelativeToolTip": "StudentManagement.Application\\Interfaces\\ICourseRepositories.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-03T04:55:44.289Z",
+              "WhenOpened": "2025-11-28T04:34:34.278Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.API\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "StudentManagement.API\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.API\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "StudentManagement.API\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T04:34:21.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetStudentByIdHandler.cs",
+              "DocumentMoniker": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Application\\Queries\\Students\\GetStudentByIdHandler.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Application\\Queries\\Students\\GetStudentByIdHandler.cs",
+              "ToolTip": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Application\\Queries\\Students\\GetStudentByIdHandler.cs",
+              "RelativeToolTip": "StudentManagement.Application\\Queries\\Students\\GetStudentByIdHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T03:45:25.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetCourseByIdHandler.cs",
+              "DocumentMoniker": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Application\\Queries\\Courses\\GetCourseByIdHandler.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Application\\Queries\\Courses\\GetCourseByIdHandler.cs",
+              "ToolTip": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Application\\Queries\\Courses\\GetCourseByIdHandler.cs",
+              "RelativeToolTip": "StudentManagement.Application\\Queries\\Courses\\GetCourseByIdHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T03:42:16.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetCourseByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Application\\Queries\\Courses\\GetCourseByIdQuery.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Application\\Queries\\Courses\\GetCourseByIdQuery.cs",
+              "ToolTip": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Application\\Queries\\Courses\\GetCourseByIdQuery.cs",
+              "RelativeToolTip": "StudentManagement.Application\\Queries\\Courses\\GetCourseByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T03:52:58.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ICourseRepositories.cs",
+              "DocumentMoniker": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Application\\Interfaces\\ICourseRepositories.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Application\\Interfaces\\ICourseRepositories.cs",
+              "ToolTip": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Application\\Interfaces\\ICourseRepositories.cs",
+              "RelativeToolTip": "StudentManagement.Application\\Interfaces\\ICourseRepositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T03:50:02.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "CourseController.cs",
               "DocumentMoniker": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.API\\Controllers\\CourseController.cs",
               "RelativeDocumentMoniker": "StudentManagement.API\\Controllers\\CourseController.cs",
               "ToolTip": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.API\\Controllers\\CourseController.cs",
               "RelativeToolTip": "StudentManagement.API\\Controllers\\CourseController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAAAuwEAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-25T04:56:54.781Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "CourseRepositories.cs",
-              "DocumentMoniker": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Infrastructure\\Repositories\\CourseRepositories.cs",
-              "RelativeDocumentMoniker": "StudentManagement.Infrastructure\\Repositories\\CourseRepositories.cs",
-              "ToolTip": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Infrastructure\\Repositories\\CourseRepositories.cs",
-              "RelativeToolTip": "StudentManagement.Infrastructure\\Repositories\\CourseRepositories.cs",
-              "ViewState": "AgIAADUAAAAAAAAAAAAgwC4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-25T03:12:32.302Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CreateCourseCommand.cs",
-              "DocumentMoniker": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Application\\Commands\\Courses\\CreateCourseCommand.cs",
-              "RelativeDocumentMoniker": "StudentManagement.Application\\Commands\\Courses\\CreateCourseCommand.cs",
-              "ToolTip": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Application\\Commands\\Courses\\CreateCourseCommand.cs",
-              "RelativeToolTip": "StudentManagement.Application\\Commands\\Courses\\CreateCourseCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-24T03:20:07.24Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Infrastructure\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "StudentManagement.Infrastructure\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Infrastructure\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "StudentManagement.Infrastructure\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-30T04:22:21.232Z",
+              "WhenOpened": "2025-11-04T07:45:24.472Z",
               "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "StudentManagement.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "StudentManagement.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwD8AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T04:18:00.846Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
+              "Title": "StudentManagement.API.csproj",
+              "DocumentMoniker": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.API\\StudentManagement.API.csproj",
+              "RelativeDocumentMoniker": "StudentManagement.API\\StudentManagement.API.csproj",
+              "ToolTip": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.API\\StudentManagement.API.csproj",
+              "RelativeToolTip": "StudentManagement.API\\StudentManagement.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-04T04:16:40.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "StudentManagement.API\\Program.cs",
+              "ToolTip": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.API\\Program.cs",
+              "RelativeToolTip": "StudentManagement.API\\Program.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:17:39.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "StudentManagement.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "StudentManagement.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAUwJIAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T06:54:51.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegisterDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Application\\Validators\\Auth\\RegisterDtoValidator.cs",
+              "RelativeDocumentMoniker": "StudentManagement.Application\\Validators\\Auth\\RegisterDtoValidator.cs",
+              "ToolTip": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.Application\\Validators\\Auth\\RegisterDtoValidator.cs",
+              "RelativeToolTip": "StudentManagement.Application\\Validators\\Auth\\RegisterDtoValidator.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAD4vx8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T05:23:10.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.API\\appsettings.json",
               "RelativeDocumentMoniker": "StudentManagement.API\\appsettings.json",
               "ToolTip": "C:\\Users\\AtmajBhanu\\Desktop\\StudentManagementSystem\\StudentManagementSystem\\StudentManagement.API\\appsettings.json",
               "RelativeToolTip": "StudentManagement.API\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-09-18T07:15:23.532Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             }
           ]
         }
